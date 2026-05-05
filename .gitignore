@@ -1,0 +1,21 @@
+# STM32CubeIDE build artifacts
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# IDE metadata
+.metadata/
+.settings/
+*.launch
+*.prefs
+
+# Object files
+*.o
+*.d
+
+# Eclipse/STM32CubeIDE project cache
+.project_caches/
